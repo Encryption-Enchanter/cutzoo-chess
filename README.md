@@ -1,3 +1,5 @@
+![CUTZOO Chess — Funny Muse pieces vs Muse Engine](cutzoo-chess-poster.webp)
+
 # ♟️ CUTZOO Chess
 
 > *Hunt the story. Fear the silence. Mind the Mini Muse pawns.*
